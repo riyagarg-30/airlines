@@ -5,4 +5,8 @@ scikit-learn==1.5.1
 joblib
 plotly
 nltk
+<<<<<<< HEAD
 vaderSentiment
+=======
+vaderSentiment
+>>>>>>> 47ba6e1 (Redesign UI with white and burgundy theme)
